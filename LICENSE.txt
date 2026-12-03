@@ -1,0 +1,11 @@
+Shinobi Rising
+Copyright (c) 2026 Pedro Henrique Ribeiro. Todos os direitos reservados.
+
+Este repositório existe apenas para hospedar a versão de teste do jogo.
+Nenhuma licença é concedida. É proibido copiar, modificar, redistribuir,
+hospedar em outro endereço, vender ou apresentar este jogo (código, arte,
+músicas, personagens, história e nome) como sendo de outra pessoa, no todo
+ou em parte, sem autorização por escrito do autor.
+
+All rights reserved. No license is granted to copy, modify, redistribute,
+re-host or claim authorship of this game or any part of it.
